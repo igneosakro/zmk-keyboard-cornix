@@ -58,6 +58,17 @@
 
 / {
 
+    behaviors {
+        mt: mod_tap {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <200>;
+            bindings = <&kp>, <&kp>;
+            display-name = "Mod-Tap";
+        };
+    };
+    
     conditional_layers {
         compatible = "zmk,conditional-layers";
         tri_layer {
