@@ -17,14 +17,14 @@
 #include <dt-bindings/zmk/pointing.h>
 
 #define BASE 0
-#define NUMBERS 1
-#define NUM 1
-#define FUNCTION 2
-#define FUNC 2
-#define SYMBOLS 3
-#define SYM 3
-#define MOUSE 4
-#define RETRO 5
+#define RETRO 1
+#define NUMBERS 2
+#define NUM 2
+#define FUNCTION 3
+#define FUNC 3
+#define SYMBOLS 4
+#define SYM 4
+#define MOUSE 5
 
 #define KEY_TAB 0
 #define KEY_T 5
@@ -147,6 +147,18 @@
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp SCRL_UP SCRL_DOWN>;
         };
 
+        retro {
+            display-name = "Retro";
+            bindings = <
+   &kp TAB             &kp Q               &kp W               &kp E               &kp R               &kp T                                                       &kp GRAVE           &kp HOME            &kp UP              &kp END             &kp PG_UP           &kp BSPC
+   &kp LSHIFT          &kp A               &kp S               &kp D               &kp F               &kp G                                                       &kp TILDE           &kp LEFT            &kp DOWN            &kp RIGHT           &kp PG_DN           &kp RSHIFT
+   &kp LCTRL           &kp Z               &kp X               &kp C               &kp V               &kp B               &kp C_MUTE          &kp C_PP            &kp PSCRN           &kp F12             &none               &none               &none               &kp RCTRL
+   &none               &none               &kp LGUI            &kp LALT            &mo NUMBERS         &kp SPACE                                                   &kp RET             &mo FUNCTION        &kp RALT            &kp DEL             &none               &none
+            >;
+
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp SCRL_UP SCRL_DOWN>;
+        };
+
         numbers {
             display-name = "Numbers";
             bindings = <
@@ -190,18 +202,6 @@
    &kp LSHIFT          &mkp MB4            &mmv MOVE_LEFT      &mmv MOVE_DOWN      &mmv MOVE_RIGHT     &msc SCRL_DOWN                                              &msc SCRL_DOWN      &mmv MOVE_LEFT      &mmv MOVE_DOWN      &mmv MOVE_RIGHT     &mkp MB4            &kp RSHFT
    &kp LCTRL           &kp F1              &kp F2              &kp F3              &kp F4              &kp F5              &trans             &trans               &bt BT_DISC 0       &bt BT_DISC 1       &bt BT_DISC 2       &bt BT_DISC 3       &bt BT_DISC 4       &kp RCTRL
    &none               &none               &trans              &mkp MB2            &mkp MB3            &mkp MB1                                                    &mkp MB1            &mkp MB3            &mkp MB2            &trans              &none               &none
-            >;
-
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp SCRL_UP SCRL_DOWN>;
-        };
-
-        retro {
-            display-name = "Retro";
-            bindings = <
-   &kp TAB             &kp Q               &kp W               &kp E               &kp R               &kp T                                                       &kp GRAVE           &kp HOME            &kp UP              &kp END             &kp PG_UP           &kp BSPC
-   &kp LSHIFT          &kp A               &kp S               &kp D               &kp F               &kp G                                                       &kp TILDE           &kp LEFT            &kp DOWN            &kp RIGHT           &kp PG_DN           &kp RSHIFT
-   &kp LCTRL           &kp Z               &kp X               &kp C               &kp V               &kp B               &kp C_MUTE          &kp C_PP            &kp PSCRN           &kp F12             &none               &none               &none               &kp RCTRL
-   &none               &none               &kp LGUI            &kp LALT            &mo NUMBERS         &kp SPACE                                                   &kp RET             &mo FUNCTION        &kp RALT            &kp DEL             &none               &none
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp SCRL_UP SCRL_DOWN>;
