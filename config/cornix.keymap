@@ -38,14 +38,14 @@
 #define KEY_LCTRL 24
 #define KEY_B 29
 #define KEY_N 30
-#define KEY_RCTRL 35
-#define KEY_WIN 38
-#define KEY_LALT 40
-#define KEY_LOWER 41
-#define KEY_SPACE 42
-#define KEY_ENTER 43
-#define KEY_RAISE 44
-#define KEY_RALT 45
+#define KEY_RCTRL 37
+#define KEY_WIN 40
+#define KEY_LALT 41
+#define KEY_LOWER 42
+#define KEY_SPACE 43
+#define KEY_ENTER 44
+#define KEY_RAISE 45
+#define KEY_RALT 46
 #define KEY_DEL 47
 
 &mt {
