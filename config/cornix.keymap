@@ -37,16 +37,16 @@
 #define KEY_RSHIFT 23
 #define KEY_LCTRL 24
 #define KEY_B 29
-#define KEY_N 31
-#define KEY_RCTRL 36
-#define KEY_WIN 39
-#define KEY_LALT 40
-#define KEY_LOWER 41
-#define KEY_SPACE 42
-#define KEY_ENTER 43
-#define KEY_RAISE 44
-#define KEY_RALT 45
-#define KEY_DEL 46
+#define KEY_N 30
+#define KEY_RCTRL 35
+#define KEY_WIN 38
+#define KEY_LALT 39
+#define KEY_LOWER 40
+#define KEY_SPACE 41
+#define KEY_ENTER 42
+#define KEY_RAISE 43
+#define KEY_RALT 44
+#define KEY_DEL 45
 
 &mt {
     tapping-term-ms = <200>;
