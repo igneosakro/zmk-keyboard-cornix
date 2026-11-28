@@ -24,9 +24,7 @@
 #define SYMBOLS 3
 #define SYM 3
 #define MOUSE 4
-#define LMOUSE 5
-#define RETRO 6
-#define ARROWS 7
+#define RETRO 5
 
 #define KEY_TAB 0
 #define KEY_T 5
@@ -72,7 +70,7 @@
         compatible = "zmk,combos";
         combo_mo_function {
             timeout-ms = <100>;
-            key-positions = <KEY_ALT KEY_LOWER>;
+            key-positions = <KEY_WIN KEY_LOWER>;
             slow-release;
             bindings = <&mo FUNCTION>;
             layers = <BASE>;
@@ -90,10 +88,10 @@
             bindings = <&to MOUSE>;
             layers = <BASE>;
         };
-        combo_to_lmouse {
+        combo_to_mouse_alt {
             timeout-ms = <50>;
-            key-positions = <KEY_WIN KEY_LALT>;
-            bindings = <&to LMOUSE>;
+            key-positions = <KEY_ALT KEY_LOWER>;
+            bindings = <&to MOUSE>;
             layers = <BASE>;
         };
         combo_to_retro {
@@ -108,29 +106,17 @@
             bindings = <&to BASE>;
             layers = <RETRO>;
         };
-        combo_to_arrows {
-            timeout-ms = <50>;
-            key-positions = <KEY_WIN KEY_LCTRL>;
-            bindings = <&to ARROWS>;
-            layers = <BASE>;
-        };
-        combo_to_base_arrows {
-            timeout-ms = <50>;
-            key-positions = <KEY_WIN KEY_LCTRL>;
-            bindings = <&to BASE>;
-            layers = <ARROWS>;
-        };
         combo_to_base {
             timeout-ms = <50>;
             key-positions = <KEY_LALT KEY_LOWER KEY_SPACE>;
             bindings = <&to BASE>;
-            layers = <MOUSE LMOUSE RETRO ARROWS>;
+            layers = <MOUSE RETRO>;
         };
         combo_to_base_alt {
             timeout-ms = <50>;
             key-positions = <KEY_ENTER KEY_RAISE KEY_RALT>;
             bindings = <&to BASE>;
-            layers = <MOUSE LMOUSE RETRO ARROWS>;
+            layers = <MOUSE RETRO>;
         };
         combo_caps_word {
             timeout-ms = <50>;
@@ -155,6 +141,66 @@
    &kp TAB             &kp Q               &kp W               &kp E               &kp R               &kp T                                                       &kp Y               &kp U               &kp I               &kp O               &kp P               &kp BSPC
    &kp LSHIFT          &kp A               &kp S               &kp D               &kp F               &kp G                                                       &kp H               &kp J               &kp K               &kp L               &kp SEMI            &mt RSHIFT SQT
    &kp LCTRL           &kp Z               &kp X               &kp C               &kp V               &kp B               &kp C_MUTE          &kp C_PP            &kp N               &kp M               &kp COMMA           &kp DOT             &kp FSLH            &mt RCTRL NUHS
+   &none               &none               &kp LGUI            &kp LALT            &mo NUMBERS         &kp SPACE                                                   &kp RET             &mo FUNCTION        &kp RALT            &kp DEL             &none               &none
+            >;
+
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp SCRL_UP SCRL_DOWN>;
+        };
+
+        numbers {
+            display-name = "Numbers";
+            bindings = <
+   &kp ESC             &kp N6              &kp N7              &kp N8              &kp N9              &kp N0                                                      &kp KP_SLASH        &kp KP_N7           &kp KP_N8           &kp KP_N9           &kp KP_MINUS        &kp BSPC
+   &mt LSHIFT CAPS     &kp N1              &kp N2              &kp N3              &kp N4              &kp N5                                                      &kp KP_ASTERISK     &kp KP_N4           &kp KP_N5           &kp KP_N6           &kp KP_PLUS         &mt RSHIFT KP_NUMLOCK
+   &mt LCTRL GRAVE     &kp NUBS            &kp MINUS           &kp EQUAL           &kp LBKT            &kp RBKT            &trans             &trans               &kp KP_N0           &kp KP_N1           &kp KP_N2           &kp KP_N3           &kp KP_DOT          &mt RCTRL C_AL_CALC
+   &none               &none               &trans              &trans              &trans              &trans                                                      &kp KP_ENTER        &trans              &trans              &trans              &none               &none
+            >;
+
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp SCRL_UP SCRL_DOWN>;
+        };
+
+        function {
+            display-name = "Function";
+            bindings = <
+   &kp ESC             &kp F9              &kp F10             &kp F11             &kp F12             &bt BT_PRV                                                  &kp INS             &kp HOME            &kp UP              &kp END             &kp PG_UP           &kp BSPC
+   &kp LSHIFT          &kp F5              &kp F6              &kp F7              &kp F8              &bt BT_NXT                                                  &kp PAUSE_BREAK     &kp LEFT            &kp DOWN            &kp RIGHT           &kp PG_DN           &mt RSHIFT SCROLLLOCK
+   &kp LCTRL           &kp F1              &kp F2              &kp F3              &kp F4              &out OUT_TOG        &trans             &trans               &kp PSCRN           &kp C_PP            &kp C_MUTE          &kp C_VOL_DN        &kp C_VOL_UP        &mt RCTRL K_APP
+   &none               &none               &trans              &trans              &trans              &trans                                                      &trans              &trans              &trans              &trans              &none               &none
+            >;
+
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp SCRL_UP SCRL_DOWN>;
+        };
+
+        symbols {
+            display-name = "Symbols";
+            bindings = <
+   &kp RA(GRAVE)       &kp MINUS           &kp RS(N2)          &kp LS(EQUAL)       &kp LS(MINUS)       &kp RA(N2)                                                  &kp RS(N4)          &kp GRAVE           &kp RS(GRAVE)       &kp LBKT            &kp SQT             &kp BSPC
+   &kp RA(N1)          &kp RA(LBKT)        &kp RA(RBKT)        &kp LS(N8)          &kp LS(N9)          &kp LS(N6)                                                  &kp RS(N5)          &kp LS(N0)          &kp LS(LBKT)        &kp RA(N4)          &kp RA(N6)          &kp LS(NUHS)
+   &kp LS(N7)          &kp RA(SQT)         &kp RA(NUHS)        &kp EQUAL           &kp RS(N1)          &kp RA(N3)          &trans             &trans               &kp RA(E)           &kp RS(N3)          &kp NUBS            &kp RS(NUBS)        &kp LS(SQT)         &kp NUHS
+   &none               &none               &trans              &trans              &trans              &trans                                                      &trans              &trans              &trans              &trans              &none               &none
+            >;
+
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp SCRL_UP SCRL_DOWN>;
+        };
+
+        mouse {
+            display-name = "Mouse";
+            bindings = <
+   &kp ESC             &mkp MB5            &msc SCRL_LEFT      &mmv MOVE_UP        &msc SCRL_RIGHT     &msc SCRL_UP                                                &msc SCRL_UP        &msc SCRL_LEFT      &mmv MOVE_UP        &msc SCRL_RIGHT     &mkp MB5            &kp BSPC
+   &kp LSHIFT          &mkp MB4            &mmv MOVE_LEFT      &mmv MOVE_DOWN      &mmv MOVE_RIGHT     &msc SCRL_DOWN                                              &msc SCRL_DOWN      &mmv MOVE_LEFT      &mmv MOVE_DOWN      &mmv MOVE_RIGHT     &mkp MB4            &kp RSHFT
+   &kp LCTRL           &kp F1              &kp F2              &kp F3              &kp F4              &kp F5              &trans             &trans               &bt BT_DISC 0       &bt BT_DISC 1       &bt BT_DISC 2       &bt BT_DISC 3       &bt BT_DISC 4       &kp RCTRL
+   &none               &none               &trans              &mkp MB2            &mkp MB3            &mkp MB1                                                    &mkp MB1            &mkp MB3            &mkp MB2            &trans              &none               &none
+            >;
+
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp SCRL_UP SCRL_DOWN>;
+        };
+
+        retro {
+            display-name = "Retro";
+            bindings = <
+   &kp TAB             &kp Q               &kp W               &kp E               &kp R               &kp T                                                       &kp GRAVE           &kp HOME            &kp UP              &kp END             &kp PG_UP           &kp BSPC
+   &kp LSHIFT          &kp A               &kp S               &kp D               &kp F               &kp G                                                       &kp TILDE           &kp LEFT            &kp DOWN            &kp RIGHT           &kp PG_DN           &kp RSHIFT
+   &kp LCTRL           &kp Z               &kp X               &kp C               &kp V               &kp B               &kp C_MUTE          &kp C_PP            &kp PSCRN           &kp F12             &none               &none               &none               &kp RCTRL
    &none               &none               &kp LGUI            &kp LALT            &mo NUMBERS         &kp SPACE                                                   &kp RET             &mo FUNCTION        &kp RALT            &kp DEL             &none               &none
             >;
 
