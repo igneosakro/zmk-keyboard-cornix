@@ -152,7 +152,7 @@
    &kp TAB             &kp Q               &kp W               &kp E               &kp R               &kp T                                                       &kp Y               &kp U               &kp I               &kp O               &kp P               &kp BSPC
    &kp LSHIFT          &kp A               &kp S               &kp D               &kp F               &kp G                                                       &kp H               &kp J               &kp K               &kp L               &kp SEMI            &mt RSHIFT SQT
    &kp LCTRL           &kp Z               &kp X               &kp C               &kp V               &kp B               &kp C_MUTE          &kp C_PP            &kp N               &kp M               &kp COMMA           &kp DOT             &kp FSLH            &mt RCTRL NUHS
-   &none               &none               &kp LGUI            &kp LALT            &mo NUMBERS         &kp SPACE                                                   &kp RET             &mo FUNCTION        &kp DEL             &mt RALT RGUI       &none               &none
+   &none               &none               &kp LGUI            &kp LALT            &mo NUMBERS         &kp SPACE                                                   &kp RET             &mo FUNCTION        &kp DEL             &kp RALT            &none               &none
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp SCRL_UP SCRL_DOWN>;
@@ -176,7 +176,7 @@
    &kp ESC             &kp N6              &kp N7              &kp N8              &kp N9              &kp N0                                                      &kp KP_SLASH        &kp KP_N7           &kp KP_N8           &kp KP_N9           &kp KP_MINUS        &kp BSPC
    &mt LSHIFT CAPS     &kp N1              &kp N2              &kp N3              &kp N4              &kp N5                                                      &kp KP_ASTERISK     &kp KP_N4           &kp KP_N5           &kp KP_N6           &kp KP_PLUS         &mt RSHIFT KP_NUMLOCK
    &mt LCTRL GRAVE     &kp NUBS            &kp MINUS           &kp EQUAL           &kp LBKT            &kp RBKT            &trans             &trans               &kp KP_N0           &kp KP_N1           &kp KP_N2           &kp KP_N3           &kp KP_DOT          &mt RCTRL C_AL_CALC
-   &none               &none               &trans              &trans              &trans              &trans                                                      &kp KP_ENTER        &lt FUNCTION KP_N0  &trans              &trans              &none               &none
+   &none               &none               &kp RGUI            &trans              &trans              &trans                                                      &kp KP_ENTER        &lt FUNCTION KP_N0  &trans              &trans              &none               &none
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp SCRL_UP SCRL_DOWN>;
