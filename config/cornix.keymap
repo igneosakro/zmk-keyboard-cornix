@@ -91,7 +91,7 @@
         compatible = "zmk,combos";
         combo_mo_function {
             timeout-ms = <100>;
-            key-positions = <KEY_WIN KEY_LOWER>;
+            key-positions = <KEY_LALT KEY_SPACE>;
             slow-release;
             bindings = <&mo FUNCTION>;
             layers = <BASE>;
