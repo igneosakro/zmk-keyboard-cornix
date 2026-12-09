@@ -96,6 +96,13 @@
             bindings = <&mo FUNCTION>;
             layers = <BASE>;
         };
+        combo_mo_numbers {
+            timeout-ms = <100>;
+            key-positions = <KEY_ENTER KEY_DEL>;
+            slow-release;
+            bindings = <&mo NUMBERS>;
+            layers = <BASE>;
+        };
         combo_mo_mouse {
             timeout-ms = <50>;
             key-positions = <KEY_LOWER KEY_SPACE>;
@@ -103,13 +110,9 @@
             bindings = <&mo MOUSE>;
             layers = <BASE>;
         };
+        
+
         combo_to_mouse {
-            timeout-ms = <50>;
-            key-positions = <KEY_RALT KEY_RAISE>;
-            bindings = <&to MOUSE>;
-            layers = <BASE>;
-        };
-        combo_to_mouse_alt {
             timeout-ms = <50>;
             key-positions = <KEY_LALT KEY_LOWER>;
             bindings = <&to MOUSE>;
@@ -121,12 +124,7 @@
             bindings = <&to RETRO>;
             layers = <BASE>;
         };
-        combo_to_base_retro {
-            timeout-ms = <50>;
-            key-positions = <KEY_LCTRL KEY_RCTRL>;
-            bindings = <&to BASE>;
-            layers = <RETRO>;
-        };
+        
         combo_to_base {
             timeout-ms = <50>;
             key-positions = <KEY_LALT KEY_LOWER KEY_SPACE>;
@@ -135,20 +133,49 @@
         };
         combo_to_base_alt {
             timeout-ms = <50>;
-            key-positions = <KEY_ENTER KEY_RAISE KEY_RALT>;
+            key-positions = <KEY_ENTER KEY_RAISE KEY_DEL>;
             bindings = <&to BASE>;
             layers = <MOUSE RETRO>;
         };
+        combo_to_base_retro {
+            timeout-ms = <50>;
+            key-positions = <KEY_LCTRL KEY_RCTRL>;
+            bindings = <&to BASE>;
+            layers = <RETRO>;
+        };
+
         combo_caps_word {
             timeout-ms = <50>;
             key-positions = <KEY_LSHIFT KEY_RSHIFT>;
             bindings = <&caps_word>;
             layers = <BASE>;
         };
+        combo_lgui {
+            timeout-ms = <50>;
+            key-positions = <KEY_LALT KEY_LCTRL>;
+            slow-release;
+            bindings = <&kp LGUI>;
+            layers = <BASE RETRO NUMBERS FUNCTION>;
+        };
+        combo_rgui {
+            timeout-ms = <50>;
+            key-positions = <KEY_DEL KEY_RCTRL>;
+            slow-release;
+            bindings = <&kp RGUI>;
+            layers = <BASE RETRO NUMBERS FUNCTION>;
+        };
+
         combo_bt_clr {
             timeout-ms = <100>;
             key-positions = <KEY_TAB KEY_BACKSPACE>;
             bindings = <&bt BT_CLR>;
+            layers = <FUNCTION>;
+        };
+
+        combo_bootloader {
+            timeout-ms = <100>;
+            key-positions = <KEY_TAB KEY_LSHIFT KEY_LCTRL KEY_BACKSPACE KEY_RSHIFT KEY_RCTRL>;
+            bindings = <&bootloader>;
             layers = <FUNCTION>;
         };
     };
