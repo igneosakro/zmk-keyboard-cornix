@@ -45,8 +45,8 @@
 #define KEY_SPACE 43
 #define KEY_ENTER 44
 #define KEY_RAISE 45
-#define KEY_RALT 46
-#define KEY_DEL 47
+#define KEY_DEL 46
+#define KEY_RWIN 48
 
 &mt {
     tapping-term-ms = <200>;
