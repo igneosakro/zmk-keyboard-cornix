@@ -55,4 +55,5 @@ include:
 
   - board: xiao_ble//zmk
     shield: settings_reset
+    snippet: nrf52840-nosd
     artifact-name: dongle_reset
