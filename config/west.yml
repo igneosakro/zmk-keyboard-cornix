@@ -14,8 +14,6 @@ manifest:
       url-base: https://github.com/cormoran
     - name: bwshockley
       url-base: https://github.com/bwshockley
-    - name: prospector
-      url-base: https://github.com/t-ogura
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -59,9 +57,5 @@ manifest:
     - name: prospector-zmk-module
       remote: bwshockley
       revision: feat/new-status-screens
-    - name: prospector-zmk-module
-      remote: prospector
-      revision: v2.2.2
-      path: modules/prospector-zmk-module
   self:
     path: config
